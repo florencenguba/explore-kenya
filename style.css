@@ -1,0 +1,28 @@
+body {
+    background-color: antiquewhite;
+    margin: o;
+    padding: o;
+    
+}
+.site-header {
+    background-color: white;
+    color: rgb(137, 69, 21);
+    margin-bottom: 10px;
+    padding: 5px;
+    
+
+}
+.card {
+    background-color: antiquewhite;
+    padding: 10px;
+    border: rgb(137, 69, 21);
+    margin: 5px;
+    border-radius: 20px;
+    
+}
+image {
+    width: 200px;
+    height: 300px;
+    border-radius: 15px;
+}
+
